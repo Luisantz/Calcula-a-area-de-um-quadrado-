@@ -14,5 +14,19 @@ Digite o tamanho do lado do quadrado:
 
 A area deste quadrado é: 16.0
 
+## 📂 Estrutura do código
+- Scanner é utilizado para capturar entradas do usuário.
+- System.out.println exibe mensagens no console.
+- System.out.printf formata a saída final mostrando a área calculada.
+- A área é calculada pela fórmula: Area = lado * lado
+
+## 🔧 Requisitos
+- Java 11 ou superior.
+- Console/terminal para execução
+
+Feito para fins de aprendizado e prática de entrada/saída em Java.
+
+
+
 
 
